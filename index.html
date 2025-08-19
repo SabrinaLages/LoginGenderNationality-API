@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="css/style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Segundo Parcial</title>
+</head>
+<body>
+
+
+          <!--Login-->
+    
+    <form method="get" class="login">
+        <h2 class="login__titulo">Iniciar Sesión</h2>
+
+        <label class="login__label">E-mail:</label>
+        <input type="email" class="login__input" id="user"  placeholder="Ingrese su email"  >
+        
+        <label class="login__label">Contraseña:</label>
+        <input type="password" class="login__input" id="password" placeholder="Ingrese su contraseña" >
+
+        <button type="button" class="login__button" onclick="validarUsuario()">Enviar</button>
+    </form>
+
+          <!--Genero y Nacionalidad-->
+
+    <form class="formCalcularPorNombre">
+        <h2 class="form__titulo">Bienvenidos</h2>
+        <label type="text" class="form_Nombre">Nombre:</label>
+        <input type="text" class="nombre_input" placeholder="Ingrese un nombre">
+        
+        <button type="button" class="formulario_button" onclick="determinarGenero()">Confirmar género</button>
+        <button type="button" class="formulario_button" onclick="determinarNacionalidad()">Determinar Nacionalidad</button>
+
+        <div id="resultadoGenero" class="resultados"></div>
+        <div id="resultadoNacionalidad" class="resultados"></div>
+    </form>
+
+    
+
+    <script src="js/codigo.js"></script>
+
+    
+</body>
+</html>
